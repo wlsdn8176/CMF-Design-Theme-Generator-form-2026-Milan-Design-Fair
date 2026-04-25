@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="ko">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>CMF Design Theme Generator</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main class="app">
+      <header class="hero">
+        <p class="eyebrow">Milan Design Fair 2026</p>
+        <h1>CMF Design Theme Generator</h1>
+        <p class="subtitle">
+          컬러/소재/마감 조합을 입력하고 밝고 산뜻한 무드의 테마를 빠르게 탐색하세요.
+        </p>
+      </header>
+
+      <section class="card">
+        <form class="theme-form">
+          <label>
+            Primary Color
+            <input type="text" placeholder="예: Soft Coral" />
+          </label>
+
+          <label>
+            Material
+            <input type="text" placeholder="예: Recycled Aluminum" />
+          </label>
+
+          <label>
+            Finish
+            <select>
+              <option>Matte</option>
+              <option>Satin</option>
+              <option>Gloss</option>
+            </select>
+          </label>
+
+          <button type="submit">Generate Theme</button>
+        </form>
+      </section>
+    </main>
+  </body>
+</html>
